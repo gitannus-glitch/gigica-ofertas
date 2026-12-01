@@ -282,7 +282,7 @@ function dataBR(iso) {
 }
 
 function tabs() {
-  const html = CATS.map(c => {
+  const html = CATS.filter(c => c.id !== "cupons" || cuponsValidos().length || atual === "cupons").map(c => {
     const cat = dados?.categorias?.find(x => x.id === c.id);
     const n = c.id === "cupons" ? cuponsValidos().length : (cat?.itens?.length ?? 0);
     return `<button class="tab" role="tab" data-id="${c.id}" aria-selected="${c.id === atual}">${c.rotulo}<span class="n">${n || ""}</span></button>`;
