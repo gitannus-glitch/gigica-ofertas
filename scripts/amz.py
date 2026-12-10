@@ -19,7 +19,11 @@ SP = timezone(timedelta(hours=-3))  # São Paulo (sem horário de verão)
 RES = ["itemInfo.title", "itemInfo.byLineInfo", "images.primary.large",
        "offersV2.listings.price", "offersV2.listings.merchantInfo",
        "offersV2.listings.availability", "offersV2.listings.isBuyBoxWinner",
-       "offersV2.listings.dealDetails"]
+       "offersV2.listings.dealDetails", "itemInfo.classifications"]
+GRUPOS_LIVRO = {"book", "ebooks", "digital ebook purchase", "kindle ebook"}
+
+def eh_livro(p):
+    return (p.get("grupo") or "").lower() in GRUPOS_LIVRO
 
 CATS = [
     ("eletronicos", "Eletrônicos", 30, ["smart tv samsung 55", "smart tv lg", "smart tv tcl", "iphone", "galaxy", "notebook",
@@ -143,6 +147,7 @@ def ler(item):
             "desconto": int(pct or 0), "selo": g(oferta, "dealDetails", "badge"),
             "fim": g(oferta, "dealDetails", "endTime"), "vendido": g(oferta, "dealDetails", "percentClaimed"),
             "acesso": g(oferta, "dealDetails", "accessType"),
+            "grupo": g(item, "itemInfo", "classifications", "productGroup", "displayValue") or "",
             "vendedor": g(oferta, "merchantInfo", "name") or "",
             "disp": (g(oferta, "availability", "type") or "").upper()}
 
@@ -329,6 +334,8 @@ def main(repo):
                 p = ler(it)
                 if not p or not em_estoque(p) or p["desconto"] < minp:
                     continue
+                if p.get("grupo") and eh_livro(p) != livros:
+                    continue                       # livro só na aba Livros; nada além de livro nela
                 if livros:
                     # livro não tem "marca": exige vendido pela Amazon e descarta usados
                     if "amazon" not in p["vendedor"].lower() or re.search(r"\b(usado|seminovo)\b", p["titulo"], re.I):
@@ -385,6 +392,8 @@ def main(repo):
             if not p or not vendedor_ok(p) or not em_estoque(p) or DESCARTE.search(p["titulo"]):
                 continue
             if not any(w in sem_acento(p["titulo"]) for w in palavras):
+                continue
+            if eh_livro(p):
                 continue
             nos = [n for n in (g(it, "browseNodeInfo", "browseNodes") or []) if g(n, "salesRank")
                    and not re.search(r"livro|hq|mang[aá]|e-?book|graphic", g(n, "displayName") or "", re.I)]
@@ -510,6 +519,8 @@ def rapido(repo):
             p = novos.get(i["asin"])
             if p is None:
                 ficam.append(i); continue          # lote falhou: mantém o dado anterior
+            if p.get("grupo") and eh_livro(p) != (cid == "livros"):
+                removidos += 1; continue           # livro fora da aba Livros (ou vice-versa)
             if not em_estoque(p) or p["desconto"] < (MIN_DESC.get(cid, 0) if cid != "mais-vendidos" else 0):
                 removidos += 1; continue           # esgotou ou a oferta acabou
             i = {k: v for k, v in i.items() if k not in ("fim", "vendido", "primeExclusivo")}
