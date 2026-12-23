@@ -2,9 +2,9 @@ name: Atualizar ofertas
 
 on:
   schedule:
-    # Normal: de hora em hora, das 7h17 às 23h17 (São Paulo). O passo "Escolher modo" decide o que roda.
-    # Edição Black Friday (até 27/11 23h58): a cada 30 min, 24h — busca completa a cada 2h e
-    # revalidação rápida de preços nas outras meias horas.
+    # Duas chances por hora (:17 e :47). O GitHub costuma atrasar ou pular execuções agendadas,
+    # então o passo "Escolher modo" não depende do horário exato: das 7h às 23h59 (São Paulo),
+    # busca sempre que as ofertas publicadas tiverem mais de 50 minutos; fora disso, não faz nada.
     - cron: "17 * * * *"
     - cron: "47 * * * *"
   workflow_dispatch: {}   # botão "Run workflow" para rodar na hora
@@ -28,23 +28,23 @@ jobs:
     outputs:
       modo: ${{ steps.modo.outputs.modo }}
     steps:
+      - uses: actions/checkout@v4
+
       - name: Escolher modo
         id: modo
         run: |
-          FIM_BLACK=$(date -u -d "2026-11-28T02:58:00Z" +%s)   # 27/11 23h58 em São Paulo
-          AGORA=$(date -u +%s); H=$((10#$(date -u +%H)))
-          EV="${{ github.event_name }}"; AG="${{ github.event.schedule }}"
+          EV="${{ github.event_name }}"
+          AGORA=$(date -u +%s)
+          H_SP=$(TZ=America/Sao_Paulo date +%H); H_SP=$((10#$H_SP))
+          ULT=$(python3 -c "import json;print(json.load(open('ofertas.json')).get('atualizadoEm') or '')" 2>/dev/null)
+          if [ -n "$ULT" ]; then IDADE=$(( (AGORA - $(date -u -d "${ULT}:00-03:00" +%s)) / 60 )); else IDADE=99999; fi
           if [ "$EV" = "push" ]; then M=publicar
           elif [ "$EV" != "schedule" ]; then M=completo
-          elif [ "$AGORA" -lt "$FIM_BLACK" ]; then
-            if [ "$AG" = "47 * * * *" ] || [ $((H % 2)) -eq 1 ]; then M=rapido; else M=completo; fi
-          else
-            if [ "$AG" = "17 * * * *" ] && { [ "$H" -ge 10 ] || [ "$H" -le 2 ]; }; then M=completo; else M=pular; fi
+          elif [ "$H_SP" -ge 7 ] && [ "$IDADE" -ge 50 ]; then M=completo
+          else M=pular
           fi
-          echo "modo=$M" >> "$GITHUB_OUTPUT"; echo "Modo: $M"
-
-      - uses: actions/checkout@v4
-        if: steps.modo.outputs.modo != 'pular'
+          echo "modo=$M" >> "$GITHUB_OUTPUT"
+          echo "Modo: $M (hora SP: $H_SP, ofertas com $IDADE min)"
 
       - name: Buscar ofertas na API da Amazon
         if: steps.modo.outputs.modo == 'completo' || steps.modo.outputs.modo == 'rapido'
