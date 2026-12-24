@@ -2,11 +2,10 @@ name: Atualizar ofertas
 
 on:
   schedule:
-    # Duas chances por hora (:17 e :47). O GitHub costuma atrasar ou pular execuções agendadas,
+    # Seis chances por hora, em minutos fora do pico. O GitHub costuma atrasar ou pular execuções agendadas,
     # então o passo "Escolher modo" não depende do horário exato: das 7h às 23h59 (São Paulo),
     # busca sempre que as ofertas publicadas tiverem mais de 50 minutos; fora disso, não faz nada.
-    - cron: "17 * * * *"
-    - cron: "47 * * * *"
+    - cron: "4,14,24,34,44,54 * * * *"   # 6 chances por hora; só busca se as ofertas tiverem 50+ min
   workflow_dispatch: {}   # botão "Run workflow" para rodar na hora
   push:
     branches: [main]      # mudança no site → só republica, sem chamar a API
