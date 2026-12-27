@@ -1,0 +1,44 @@
+name: Relógio de atualização
+
+# O agendamento (cron) gratuito do GitHub atrasa e descarta muitas execuções.
+# Este "relógio" faz uma corrente: espera ~55 min e dispara "Atualizar ofertas",
+# que ao terminar liga o relógio de novo. De madrugada (0h–7h, São Paulo) ele espera até as 7h05.
+# Se a corrente quebrar, o cron de reserva do "Atualizar ofertas" a reinicia.
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: gigica-relogio
+  cancel-in-progress: true      # só existe um relógio por vez (o mais novo vale)
+
+jobs:
+  esperar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Calcular espera
+        id: calc
+        run: |
+          AGORA=$(date -u +%s)
+          ALVO=$((AGORA + 55*60))
+          H=$((10#$(TZ=America/Sao_Paulo date -d "@$ALVO" +%H)))
+          if [ "$H" -lt 7 ]; then
+            DIA=$(TZ=America/Sao_Paulo date -d "@$ALVO" +%F)
+            ALVO=$(date -u -d "${DIA}T07:05:00-03:00" +%s)
+          fi
+          LIMITE=$((5*3600 + 30*60))                 # um job pode rodar no máximo 6h
+          ESPERA=$((ALVO - AGORA))
+          if [ "$ESPERA" -gt "$LIMITE" ]; then ESPERA=$LIMITE; PROX=relogio.yml; else PROX=atualizar-ofertas.yml; fi
+          echo "espera=$ESPERA" >> "$GITHUB_OUTPUT"; echo "prox=$PROX" >> "$GITHUB_OUTPUT"
+          echo "Esperando $((ESPERA/60)) min; depois dispara $PROX"
+      - name: Esperar
+        run: sleep ${{ steps.calc.outputs.espera }}
+      - name: Disparar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run "${{ steps.calc.outputs.prox }}" --ref main --repo "${{ github.repository }}"
