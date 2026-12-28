@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-28T14:36",
+ "atualizadoEm": "2026-12-28T14:46",
  "categorias": [
   {
    "id": "destaques",
@@ -84,36 +84,37 @@
      "menor30": true,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "6580921617",
-     "nome": "Grandes Obras de Jane Austen",
-     "preco": 37.88,
-     "era": 89.9,
-     "desconto": 57,
+     "asin": "6560952177",
+     "nome": "Biblioteca Desenvolvimento Pessoal: O Poder da Prosperidade",
+     "preco": 38.84,
+     "era": 89.7,
+     "desconto": 56,
      "selo": "Oferta",
-     "imagem": "https://m.media-amazon.com/images/I/41EPdmVPJJL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/6580921617?tag=gigicaofertas-20",
+     "imagem": "https://m.media-amazon.com/images/I/41k0hLaDHXL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/6560952177?tag=gigicaofertas-20",
      "eraSuspeito": false,
      "fim": "2027-01-04T02:59:59Z",
-     "vendido": 19,
+     "vendido": 26,
      "ranking": {
-      "pos": 4,
-      "cat": "Britânica"
+      "pos": 56,
+      "cat": "Finanças Pessoais"
      },
      "categoria": "Livros"
     },
     {
-     "menor30": false,
+     "menor30": true,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B0CT5WQHH4",
-     "nome": "JBL Authentics 300, Caixa de Som Bluetooth Portátil - Preto",
-     "preco": 1929.9,
-     "era": 3299.0,
-     "desconto": 41,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/41AnbJxZH4L._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B0CT5WQHH4?tag=gigicaofertas-20",
+     "asin": "B0CY1PJ2CN",
+     "nome": "GameSir Kaleid Wired Controller para Xbox com alavancas de efeito Hall e acionadores…",
+     "preco": 260.8,
+     "era": 459.0,
+     "desconto": 43,
+     "selo": "Termina em ",
+     "imagem": "https://m.media-amazon.com/images/I/41Tk7Hz3gmL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0CY1PJ2CN?tag=gigicaofertas-20",
      "eraSuspeito": false,
+     "fim": "2026-12-29T02:59:59Z",
      "categoria": "Eletrônicos"
     },
     {
@@ -231,6 +232,20 @@
      "eraSuspeito": false
     },
     {
+     "menor30": true,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0GKQTCXL8",
+     "nome": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Câmera Tripla de 50+12+10, Tela Grande de…",
+     "preco": 4432.28,
+     "era": 7499.0,
+     "desconto": 40,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31jjwNObQEL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0GKQTCXL8?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
@@ -242,6 +257,48 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/31gepSMS7UL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B0DWYLYCYZ?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0H34RWDRN",
+     "nome": "Robô Aspirador Velds V50, 3 em 1 - Varre Aspira e Passa Pano, Sucção Potente 10.000Pa…",
+     "preco": 1199.0,
+     "era": 2299.0,
+     "desconto": 47,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31UkrPIhbBL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0H34RWDRN?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0DXR7GNWJ",
+     "nome": "Apple iPhone 16e de 128 GB — Preto",
+     "preco": 3376.72,
+     "era": 5799.0,
+     "desconto": 41,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/318Rhf2amVL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0DXR7GNWJ?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0BYQ7FM7R",
+     "nome": "Panasonic Micro-ondas Air Fryer 30L Preto NN-CD89NBRUK 220v",
+     "preco": 1099.0,
+     "era": 2099.0,
+     "desconto": 47,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31qfp1P3qEL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0BYQ7FM7R?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -341,19 +398,18 @@
      }
     },
     {
-     "menor30": true,
+     "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B0CY1PJ2CN",
-     "nome": "GameSir Kaleid Wired Controller para Xbox com alavancas de efeito Hall e acionadores…",
-     "preco": 260.8,
-     "era": 459.0,
-     "desconto": 43,
-     "selo": "Termina em ",
-     "imagem": "https://m.media-amazon.com/images/I/41Tk7Hz3gmL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B0CY1PJ2CN?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "fim": "2026-12-29T02:59:59Z"
+     "asin": "B0CT5WQHH4",
+     "nome": "JBL Authentics 300, Caixa de Som Bluetooth Portátil - Preto",
+     "preco": 1929.9,
+     "era": 3299.0,
+     "desconto": 41,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/41AnbJxZH4L._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0CT5WQHH4?tag=gigicaofertas-20",
+     "eraSuspeito": false
     },
     {
      "menor30": true,
@@ -659,7 +715,7 @@
      "link": "https://www.amazon.com.br/dp/B09GSR58JF?tag=gigicaofertas-20",
      "eraSuspeito": false,
      "fim": "2027-01-02T02:55:00Z",
-     "vendido": 89,
+     "vendido": 90,
      "categoria": "Beleza"
     },
     {
@@ -777,30 +833,9 @@
      "link": "https://www.amazon.com.br/dp/6584956652?tag=gigicaofertas-20",
      "eraSuspeito": false,
      "fim": "2027-01-04T02:59:59Z",
-     "vendido": 91,
+     "vendido": 92,
      "ranking": {
       "pos": 27,
-      "cat": "Literatura Contemporânea"
-     },
-     "categoria": "Livros"
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "6583970627",
-     "nome": "Coleção Machado de Assis - Luxo Capa Dura",
-     "preco": 54.61,
-     "era": 149.9,
-     "desconto": 63,
-     "selo": "Oferta",
-     "imagem": "https://m.media-amazon.com/images/I/514jqZ19YvL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/6583970627?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "fim": "2027-01-04T02:59:59Z",
-     "vendido": 18,
-     "ranking": {
-      "pos": 93,
       "cat": "Literatura Contemporânea"
      },
      "categoria": "Livros"
@@ -1004,9 +1039,9 @@
      "link": "https://www.amazon.com.br/dp/6583970465?tag=gigicaofertas-20",
      "eraSuspeito": false,
      "fim": "2027-01-04T02:59:59Z",
-     "vendido": 41,
+     "vendido": 42,
      "ranking": {
-      "pos": 27,
+      "pos": 31,
       "cat": "Finanças"
      },
      "categoria": "Livros"
@@ -1030,6 +1065,23 @@
       "pos": 56,
       "cat": "Finanças Pessoais"
      },
+     "categoria": "Livros"
+    },
+    {
+     "menor30": true,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "6560952177",
+     "nome": "Biblioteca Desenvolvimento Pessoal: O Poder da Prosperidade",
+     "preco": 38.84,
+     "era": 89.7,
+     "desconto": 56,
+     "selo": "Oferta",
+     "imagem": "https://m.media-amazon.com/images/I/41k0hLaDHXL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/6560952177?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "fim": "2027-01-04T02:59:59Z",
+     "vendido": 37,
      "categoria": "Livros"
     },
     {
@@ -1126,7 +1178,7 @@
      "link": "https://www.amazon.com.br/dp/8582892101?tag=gigicaofertas-20",
      "eraSuspeito": false,
      "fim": "2027-01-04T02:59:59Z",
-     "vendido": 42,
+     "vendido": 43,
      "ranking": {
       "pos": 1,
       "cat": "Comércio on-line"
@@ -1337,24 +1389,6 @@
      }
     },
     {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "B002NLADVU",
-     "nome": "Oster Cafeteira Oster com Jarra Inox 1,2L, OCAF650, 127V",
-     "preco": 184.0,
-     "era": 249.9,
-     "desconto": 26,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/31KrkUudgTL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B002NLADVU?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "ranking": {
-      "pos": 1,
-      "cat": "Cafeteiras de Filtro"
-     }
-    },
-    {
      "menor30": true,
      "abaixoMedia": 20,
      "baixou": false,
@@ -1388,6 +1422,24 @@
      "ranking": {
       "pos": 1,
       "cat": "Masculinos"
+     }
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0DK47MS8D",
+     "nome": "NIVEA SUN Protetor Solar Protect & Hidrata FPS 50 200ml + NIVEA SUN Protetor Solar Facial…",
+     "preco": 49.99,
+     "era": null,
+     "desconto": 0,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/41Dfbflu3lL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0DK47MS8D?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "ranking": {
+      "pos": 1,
+      "cat": "Protetores Solares Faciais"
      }
     },
     {
@@ -1463,6 +1515,24 @@
      }
     },
     {
+     "menor30": true,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0CBCRP3BS",
+     "nome": "OMO Lava-Roupas Líquido Ultra Power Frasco 1,8L",
+     "preco": 23.99,
+     "era": 32.99,
+     "desconto": 27,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/416Ap+9jf6L._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0CBCRP3BS?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "ranking": {
+      "pos": 1,
+      "cat": "Sabão para Roupa"
+     }
+    },
+    {
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
@@ -1486,9 +1556,9 @@
      "baixou": false,
      "asin": "B07FNFPSWL",
      "nome": "Papel Higiênico Neve Folha Tripla Leve 24 Pague 21 20 Metros",
-     "preco": 49.32,
+     "preco": 49.66,
      "era": 54.99,
-     "desconto": 10,
+     "desconto": 9,
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/41svY6J42yL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B07FNFPSWL?tag=gigicaofertas-20",
@@ -1568,6 +1638,24 @@
      "ranking": {
       "pos": 2,
       "cat": "Fones de Ouvido e Retornos Intra-Auriculares"
+     }
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B002NLADVU",
+     "nome": "Oster Cafeteira Oster com Jarra Inox 1,2L, OCAF650, 127V",
+     "preco": 184.0,
+     "era": 249.9,
+     "desconto": 26,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31KrkUudgTL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B002NLADVU?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "ranking": {
+      "pos": 2,
+      "cat": "Cafeteiras de Filtro"
      }
     },
     {
@@ -1880,24 +1968,6 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B0DK47MS8D",
-     "nome": "NIVEA SUN Protetor Solar Protect & Hidrata FPS 50 200ml + NIVEA SUN Protetor Solar Facial…",
-     "preco": 49.99,
-     "era": null,
-     "desconto": 0,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/41Dfbflu3lL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B0DK47MS8D?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "ranking": {
-      "pos": 3,
-      "cat": "Protetores Solares Faciais"
-     }
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
      "asin": "B07DTN9W36",
      "nome": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
      "preco": 31.99,
@@ -2060,6 +2130,24 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
+     "asin": "B0CQ2XRTNQ",
+     "nome": "Notebook ASUS VivoBook Go, 15 AMD Ryzen 5 7520U, 8 GB, 256 GB SSD, W11 Home Tela 15,6\"…",
+     "preco": 3159.0,
+     "era": 4099.0,
+     "desconto": 22,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31JNx5RP4zL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0CQ2XRTNQ?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "ranking": {
+      "pos": 12,
+      "cat": "Laptops Tradicionais"
+     }
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
      "asin": "B0CYW2N6TX",
      "nome": "Notebook ASUS VivoBook Go 15, AMD RYZEN 5 7520U, 8GB, 512GB SSD, KeepOS/Linux, Tela 15,6\"…",
      "preco": 3199.0,
@@ -2070,7 +2158,7 @@
      "link": "https://www.amazon.com.br/dp/B0CYW2N6TX?tag=gigicaofertas-20",
      "eraSuspeito": false,
      "ranking": {
-      "pos": 10,
+      "pos": 12,
       "cat": "Laptops Tradicionais"
      }
     },
@@ -2180,24 +2268,6 @@
      "ranking": {
       "pos": 25,
       "cat": "Aspiradores de Pó e Cuidados com o Chão"
-     }
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "B07HZMCZKL",
-     "nome": "Ypê Lava Roupas Líquido Tixan Primavera 3L",
-     "preco": 31.99,
-     "era": 37.67,
-     "desconto": 15,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/41+zhJ155SL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B07HZMCZKL?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "ranking": {
-      "pos": 31,
-      "cat": "Sabão para Roupa"
      }
     }
    ]
@@ -2409,20 +2479,6 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B0F3LTWYS5",
-     "nome": "Tablet Samsung Galaxy Tab S10 FE, Cinza, 128GB, 8GB RAM, Tela Imersiva de 10.9\" 90Hz…",
-     "preco": 2856.71,
-     "era": 4199.0,
-     "desconto": 31,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/41omkxE5GIL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B0F3LTWYS5?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
      "asin": "B0D2LMYM9S",
      "nome": "JBL Xtreme 4 Caixa de Som Bluetooth Portátil com Powerbank Azul",
      "preco": 1698.97,
@@ -2473,6 +2529,20 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/41AnbJxZH4L._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B0CT5WQHH4?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": true,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0GKQTCXL8",
+     "nome": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Câmera Tripla de 50+12+10, Tela Grande de…",
+     "preco": 4432.28,
+     "era": 7499.0,
+     "desconto": 40,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31jjwNObQEL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0GKQTCXL8?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -2952,6 +3022,20 @@
      "eraSuspeito": false
     },
     {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B08ZJQQ5QP",
+     "nome": "BLACK+DECKER Aspirador de Pó Vertical 2 em 1, Aspirador Ciclônico de Longo Alcance…",
+     "preco": 229.0,
+     "era": 469.0,
+     "desconto": 51,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/21sYIkBTG9L._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B08ZJQQ5QP?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
      "menor30": true,
      "abaixoMedia": 20,
      "baixou": false,
@@ -3121,6 +3205,20 @@
      "eraSuspeito": false
     },
     {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0D98FM9KP",
+     "nome": "MONDIAL Liquidificador Pratic Turbo, Preto, 550W, 110V - L-98-B",
+     "preco": 84.94,
+     "era": 154.9,
+     "desconto": 45,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/41KjKJZCwjL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0D98FM9KP?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
      "menor30": true,
      "abaixoMedia": null,
      "baixou": false,
@@ -3188,6 +3286,20 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/41DQwmZ7aOL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B0B5Y7GM5H?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0BVSDXMQJ",
+     "nome": "Mixer Mallory Trikxer Pratic - 3 EM 1 127V",
+     "preco": 139.99,
+     "era": 239.0,
+     "desconto": 41,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31QiooG3kQL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0BVSDXMQJ?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -3489,20 +3601,6 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/3160chSfelL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B0B92VQXY8?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "B06WPBHQT6",
-     "nome": "Shampoo de Ginseng Tío Nacho, Com Geleia Real, 415ml",
-     "preco": 22.99,
-     "era": 45.99,
-     "desconto": 50,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/416V5YON6ML._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B06WPBHQT6?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -3970,7 +4068,7 @@
      "link": "https://www.amazon.com.br/dp/B09GSR58JF?tag=gigicaofertas-20",
      "eraSuspeito": false,
      "fim": "2027-01-02T02:55:00Z",
-     "vendido": 89
+     "vendido": 90
     },
     {
      "menor30": false,
@@ -4096,6 +4194,20 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/31+A4iJ8kRL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B00WGBB5YG?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0F79LTJSZ",
+     "nome": "Sallve Creme Retexturizador Noturno 30g",
+     "preco": 73.8,
+     "era": 109.9,
+     "desconto": 32,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31evuXko55L._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0F79LTJSZ?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -4684,6 +4796,20 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
+     "asin": "B0FCZXDZSV",
+     "nome": "Acqua di Giò Profondo Giorgio Armani, Perfume Masculino Eau de Toilette, Fragrância…",
+     "preco": 433.9,
+     "era": 649.0,
+     "desconto": 33,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/21Td4y0A+bL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0FCZXDZSV?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
      "asin": "B0DQVN9Q7Q",
      "nome": "Armani Beauty, Stronger With You Parfum, 50ml, Giorgio Armani Perfume Masculino…",
      "preco": 495.4,
@@ -4706,20 +4832,6 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/412eyvniUXL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B0DVHB1ZLX?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "B08DHW4CT9",
-     "nome": "Armani Beauty, My Way Eau de Parfum, 30ml, Giorgio Armani Perfume Feminino Refilável…",
-     "preco": 397.9,
-     "era": 569.0,
-     "desconto": 30,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/31Jk2tx2AaL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B08DHW4CT9?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -5576,14 +5688,14 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B0FJSCYQCD",
-     "nome": "Veja Gotas de Perfume Água Marinha Algodão Limpador Perfumado Concentrado 100 ml",
-     "preco": 10.79,
-     "era": 23.92,
-     "desconto": 54,
+     "asin": "B074LQXGM7",
+     "nome": "Meu Cacho Minha Vida Condicionador 500g , Lola Cosmetics",
+     "preco": 25.43,
+     "era": 49.9,
+     "desconto": 49,
      "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/41exUF91ixL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B0FJSCYQCD?tag=gigicaofertas-20",
+     "imagem": "https://m.media-amazon.com/images/I/413GnVgAGuL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B074LQXGM7?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -5698,6 +5810,20 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/41N+AXnu7xL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B07F1X5GSR?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B06WPBHQT6",
+     "nome": "Shampoo de Ginseng Tío Nacho, Com Geleia Real, 415ml",
+     "preco": 22.99,
+     "era": 45.99,
+     "desconto": 50,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/416V5YON6ML._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B06WPBHQT6?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -5818,20 +5944,6 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B0FG1QCRDK",
-     "nome": "Dove Shampoo Bond Intense Repair + Peptídeo 600ml Pump",
-     "preco": 27.9,
-     "era": 45.9,
-     "desconto": 39,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/31uMy5-89lL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B0FG1QCRDK?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
      "asin": "B07DZ7JP87",
      "nome": "Harpic Power Plus Desinfetante e Desodorizador Sanitário em Gel Lavanda 500ml",
      "preco": 13.69,
@@ -5868,6 +5980,20 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/41tDmL1JmSL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B0BF822DBD?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B088Z64C82",
+     "nome": "Dove Sabonete Em Barra Branco 90G - 8 Unidades",
+     "preco": 32.99,
+     "era": 44.72,
+     "desconto": 26,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/414sIM52SlL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B088Z64C82?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -6099,20 +6225,6 @@
      "eraSuspeito": false
     },
     {
-     "menor30": true,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "B07DHRS6RN",
-     "nome": "Sabonete Líquido Johnson's Baby Hora do Sono, Lavanda, 400ml",
-     "preco": 26.28,
-     "era": 44.99,
-     "desconto": 41,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/31wRCIkR7cL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B07DHRS6RN?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
@@ -6287,20 +6399,6 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B07LFFB9BK",
-     "nome": "Sabonete em Barra de Leite NIVEA, 85g",
-     "preco": 2.99,
-     "era": 4.8,
-     "desconto": 37,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/31OuDGmj4TL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B07LFFB9BK?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
      "asin": "B0D2JFLPHM",
      "nome": "GA.MA ITALY Aparador de Pelos G-Blade W&D Bivolt",
      "preco": 112.76,
@@ -6351,6 +6449,20 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/41xFDaijBIL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B01LNQX9BG?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": true,
+     "asin": "B08VCP7GMD",
+     "nome": "Gillette Mach3 Carga para Aparelho de Barbear 16 Unidades",
+     "preco": 98.99,
+     "era": 151.92,
+     "desconto": 34,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/51UFlMWnOXL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B08VCP7GMD?tag=gigicaofertas-20",
      "eraSuspeito": false
     }
    ]
@@ -6658,20 +6770,6 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/31MGWUPS17L._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B087FQBHMK?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "B08HT16FKW",
-     "nome": "Cachaça de Jambu - Jambuzera 500ml",
-     "preco": 59.9,
-     "era": 89.67,
-     "desconto": 33,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/315VDU3RSWL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B08HT16FKW?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -7167,6 +7265,20 @@
      "imagem": "https://m.media-amazon.com/images/I/41ZiyV9P38L._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B07XYH874V?tag=gigicaofertas-20",
      "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B00XUIHXCM",
+     "nome": "Campari Aperitivo Bitter - Garrafa Magnum 3L",
+     "preco": 789.45,
+     "era": 999.0,
+     "desconto": 20,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/41-zWePh16L._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B00XUIHXCM?tag=gigicaofertas-20",
+     "eraSuspeito": false
     }
    ]
   },
@@ -7222,9 +7334,9 @@
      "link": "https://www.amazon.com.br/dp/6583970465?tag=gigicaofertas-20",
      "eraSuspeito": false,
      "fim": "2027-01-04T02:59:59Z",
-     "vendido": 41,
+     "vendido": 42,
      "ranking": {
-      "pos": 27,
+      "pos": 31,
       "cat": "Finanças"
      }
     },
@@ -7376,6 +7488,24 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
+     "asin": "6560954269",
+     "nome": "PNL - Programação Neurolinguística - 101 Lições Fáceis",
+     "preco": 29.94,
+     "era": 49.9,
+     "desconto": 40,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/41MrtPUDvRL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/6560954269?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "ranking": {
+      "pos": 1,
+      "cat": "Metas e Objetivos"
+     }
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
      "asin": "6583627868",
      "nome": "Viciado em Você - Hananoi-kun - Volume 01",
      "preco": 27.44,
@@ -7480,14 +7610,14 @@
      "link": "https://www.amazon.com.br/dp/6584956652?tag=gigicaofertas-20",
      "eraSuspeito": false,
      "fim": "2027-01-04T02:59:59Z",
-     "vendido": 91,
+     "vendido": 92,
      "ranking": {
       "pos": 27,
       "cat": "Literatura Contemporânea"
      }
     },
     {
-     "menor30": true,
+     "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
      "asin": "6580921005",
@@ -7724,30 +7854,10 @@
      "link": "https://www.amazon.com.br/dp/8582892101?tag=gigicaofertas-20",
      "eraSuspeito": false,
      "fim": "2027-01-04T02:59:59Z",
-     "vendido": 42,
+     "vendido": 43,
      "ranking": {
       "pos": 1,
       "cat": "Comércio on-line"
-     }
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "6583970627",
-     "nome": "Coleção Machado de Assis - Luxo Capa Dura",
-     "preco": 54.61,
-     "era": 149.9,
-     "desconto": 63,
-     "selo": "Oferta",
-     "imagem": "https://m.media-amazon.com/images/I/514jqZ19YvL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/6583970627?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "fim": "2027-01-04T02:59:59Z",
-     "vendido": 18,
-     "ranking": {
-      "pos": 93,
-      "cat": "Literatura Contemporânea"
      }
     },
     {
@@ -7873,6 +7983,22 @@
       "pos": 24,
       "cat": "Bíblia e Outros Textos Sagrados"
      }
+    },
+    {
+     "menor30": true,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "6583060531",
+     "nome": "A livraria dos sonhos",
+     "preco": 22.43,
+     "era": 49.9,
+     "desconto": 55,
+     "selo": "Oferta",
+     "imagem": "https://m.media-amazon.com/images/I/41y3ptADxZL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/6583060531?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "fim": "2027-01-04T02:59:59Z",
+     "vendido": 37
     },
     {
      "menor30": false,
@@ -8114,42 +8240,6 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "857860184X",
-     "nome": "Cartas de um diabo a seu aprendiz",
-     "preco": 33.33,
-     "era": 69.9,
-     "desconto": 52,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/51KSiJRhUnL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/857860184X?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "ranking": {
-      "pos": 1,
-      "cat": "Literatura Religiosa"
-     }
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "6559883612",
-     "nome": "Aurora ― Ficção distópica, com pôster e ilustrações internas",
-     "preco": 44.61,
-     "era": 94.9,
-     "desconto": 52,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/41erNfgbb8L._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/6559883612?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "ranking": {
-      "pos": 8,
-      "cat": "Ficção Religiosa"
-     }
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
      "asin": "6553932425",
      "nome": "Me encontre no lago",
      "preco": 37.48,
@@ -8234,6 +8324,24 @@
      "ranking": {
       "pos": 2,
       "cat": "A Palavra de Deus"
+     }
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "6559810372",
+     "nome": "Até o verão terminar",
+     "preco": 32.69,
+     "era": 64.9,
+     "desconto": 49,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/51ccTKC7y1L._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/6559810372?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "ranking": {
+      "pos": 6,
+      "cat": "Jovens Adultos e Universitários"
      }
     },
     {
