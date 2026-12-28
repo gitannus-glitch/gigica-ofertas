@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-27T21:13",
+ "atualizadoEm": "2026-12-27T21:23",
  "categorias": [
   {
    "id": "destaques",
@@ -94,7 +94,7 @@
      "link": "https://www.amazon.com.br/dp/B08W6NG8FV?tag=gigicaofertas-20",
      "eraSuspeito": false,
      "fim": "2027-01-01T02:55:00Z",
-     "vendido": 62,
+     "vendido": 63,
      "categoria": "Casa & Mercado"
     },
     {
@@ -548,7 +548,7 @@
      "link": "https://www.amazon.com.br/dp/B08W6NG8FV?tag=gigicaofertas-20",
      "eraSuspeito": false,
      "fim": "2027-01-01T02:55:00Z",
-     "vendido": 62,
+     "vendido": 63,
      "categoria": "Casa & Mercado"
     },
     {
@@ -785,6 +785,23 @@
      "categoria": "Livros"
     },
     {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "6583187221",
+     "nome": "A sutil arte de atrair",
+     "preco": 12.13,
+     "era": 34.9,
+     "desconto": 65,
+     "selo": "Oferta",
+     "imagem": "https://m.media-amazon.com/images/I/41mlxw+KP-L._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/6583187221?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "fim": "2027-01-04T02:59:59Z",
+     "vendido": 49,
+     "categoria": "Livros"
+    },
+    {
      "menor30": true,
      "abaixoMedia": null,
      "baixou": false,
@@ -987,27 +1004,6 @@
      "ranking": {
       "pos": 1,
       "cat": "Contemporânea"
-     },
-     "categoria": "Livros"
-    },
-    {
-     "menor30": true,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "6560950743",
-     "nome": "A Ciência de Ficar Rico",
-     "preco": 13.24,
-     "era": 29.9,
-     "desconto": 55,
-     "selo": "Oferta",
-     "imagem": "https://m.media-amazon.com/images/I/51hh3el4UKL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/6560950743?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "fim": "2027-01-04T02:59:59Z",
-     "vendido": 72,
-     "ranking": {
-      "pos": 5,
-      "cat": "Educação"
      },
      "categoria": "Livros"
     },
@@ -1432,24 +1428,6 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B07FN9FV99",
-     "nome": "Papel Higiênico Neve Supreme Folha Tripla Leve 16 Pague 15 20 Metros",
-     "preco": 38.9,
-     "era": null,
-     "desconto": 0,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/41mGrzBg9FL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B07FN9FV99?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "ranking": {
-      "pos": 1,
-      "cat": "Papel Higiênico"
-     }
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
      "asin": "B077L5XB3R",
      "nome": "Café Especial Orfeu Clássico em Grãos 250g Torra Média",
      "preco": 35.9,
@@ -1792,6 +1770,24 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
+     "asin": "B07D5QH4QK",
+     "nome": "Personal Papel Higiênico Vip Folha Dupla 4 Unidades Branco (Embalagem Pode Variar)",
+     "preco": 7.61,
+     "era": null,
+     "desconto": 0,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/41mBUGzChjL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B07D5QH4QK?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "ranking": {
+      "pos": 2,
+      "cat": "Papel Higiênico"
+     }
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
      "asin": "B09MWN12GJ",
      "nome": "Coffee Mais │Café Super Especial ARARA em Grãos │100% Arábica │ Torra Média │250g",
      "preco": 23.18,
@@ -1804,24 +1800,6 @@
      "ranking": {
       "pos": 2,
       "cat": "Torrado"
-     }
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "B08R93TVRG",
-     "nome": "Air Fryer Oven Philco 12L 1800W 4 em 1 PFR2200P 127V",
-     "preco": 419.0,
-     "era": null,
-     "desconto": 0,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/410UriYRE2L._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B08R93TVRG?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "ranking": {
-      "pos": 3,
-      "cat": "Air Fryers"
      }
     },
     {
@@ -3198,6 +3176,78 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
+     "asin": "B0DPR95Y72",
+     "nome": "Panela de Arroz Gaabor, RC-20M01A, 220V, 5 Xícaras",
+     "preco": 124.99,
+     "era": 199.0,
+     "desconto": 37,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31nxFcIHLVL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0DPR95Y72?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0DWBCG2M9",
+     "nome": "Ninja, Liquidificador, Kitchen System, 3 em 1, 1.200W, 110V",
+     "preco": 1419.0,
+     "era": 2499.0,
+     "desconto": 43,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/41bH+QMonyL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0DWBCG2M9?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": 59,
+     "baixou": false,
+     "asin": "B09JCHF1N9",
+     "nome": "BLACK+DECKER Aspirador de Pó Vertical, Powerseries 2 em 1, com Sistema Autosense, Modelo…",
+     "preco": 736.0,
+     "era": 1289.0,
+     "desconto": 42,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/21RkgJsbpiL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B09JCHF1N9?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B076BBQRRQ",
+     "nome": "Electrolux Aspirador Água e Pó Compacto AWD01 1400W Função Sopro 220V",
+     "preco": 204.9,
+     "era": 339.9,
+     "desconto": 39,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/41G3RoaUjlL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B076BBQRRQ?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": true,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0DPL7Z6Z9",
+     "nome": "Cafeteira Mallory Aroma Plus 18X 127V",
+     "preco": 73.12,
+     "era": 129.99,
+     "desconto": 43,
+     "selo": "Termina em ",
+     "imagem": "https://m.media-amazon.com/images/I/31j64xtQHNL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0DPL7Z6Z9?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "fim": "2026-12-28T02:55:00Z",
+     "vendido": 14
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
      "asin": "B0CZPPGPJC",
      "nome": "Robô Aspirador RCV 5 Karcher",
      "preco": 2434.5,
@@ -3429,20 +3479,6 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B08FR6RSCJ",
-     "nome": "Bio-Oil LOÇÃO HIDRATANTE CORPORAL PARA PELE SECAS E RESSECADAS 250ML",
-     "preco": 35.79,
-     "era": 75.99,
-     "desconto": 52,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/414kUnRCiQL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B08FR6RSCJ?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
      "asin": "B06X974F7H",
      "nome": "Tío Nacho Antigrisalho Shampoo 415ml - Henna, Geleia Real e Antiqueda",
      "preco": 22.99,
@@ -3608,6 +3644,20 @@
      "eraSuspeito": false
     },
     {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B09HW92VTZ",
+     "nome": "Eudora Siàge Hair-Plastia Máscara Capilar 250g",
+     "preco": 51.31,
+     "era": 85.99,
+     "desconto": 40,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/3159MbW335L._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B09HW92VTZ?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
      "menor30": true,
      "abaixoMedia": 58,
      "baixou": false,
@@ -3718,6 +3768,20 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/21sxSZLUfdL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B0FG1Q5D9D?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B07DHRL34V",
+     "nome": "Loção Hidratante Corporal Johnson's Baby, 200ml",
+     "preco": 25.49,
+     "era": 48.99,
+     "desconto": 47,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31o4CEKXOFL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B07DHRL34V?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -4143,20 +4207,6 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/31SSsAp8xJL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B0CCT3H2YJ?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "B0D2YFWGHF",
-     "nome": "Esponja de Maquiagem Océane Flat Blend, Azul",
-     "preco": 23.9,
-     "era": 32.5,
-     "desconto": 26,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/31VBrHa5nAL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B0D2YFWGHF?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -5273,20 +5323,6 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B0D4N6SHRT",
-     "nome": "Katiguá, Magnésio 5 fontes, Malato/Óxido/Tauro/Quelato/Citrato, Dose máxima, Sem sabor…",
-     "preco": 31.59,
-     "era": 48.19,
-     "desconto": 34,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/41vK6iK-X+L._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B0D4N6SHRT?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
      "asin": "B07L5T3X9S",
      "nome": "Integralmedica Creatina Hardcore 60 Cápsulas Pura Monohidratada |",
      "preco": 19.21,
@@ -5631,6 +5667,20 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
+     "asin": "B0G3YND2VS",
+     "nome": "Bigens Vitamina C + Zinco Quelato LipoSolis®, 60 Cápsulas",
+     "preco": 59.16,
+     "era": 78.96,
+     "desconto": 25,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/417+Ju7TEhL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0G3YND2VS?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
      "asin": "B0CXW1BY76",
      "nome": "Sallve Super Vitamina C 20% 30ml",
      "preco": 51.44,
@@ -5847,20 +5897,6 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B077C2D43T",
-     "nome": "Shampoo Johnson's Baby Cabelos Claros, 400ml",
-     "preco": 17.98,
-     "era": 34.99,
-     "desconto": 48,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/31m5fB8yLyL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B077C2D43T?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
      "asin": "B0BXFMNMNX",
      "nome": "3 Corações Cápsula Café Espresso Gourmet Dark Roast - 10 unid",
      "preco": 16.99,
@@ -5899,7 +5935,7 @@
      "link": "https://www.amazon.com.br/dp/B08W6NG8FV?tag=gigicaofertas-20",
      "eraSuspeito": false,
      "fim": "2027-01-01T02:55:00Z",
-     "vendido": 62
+     "vendido": 63
     },
     {
      "menor30": true,
@@ -6497,6 +6533,20 @@
      "imagem": "https://m.media-amazon.com/images/I/41Y+3gIeB9S._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B0876XP33G?tag=gigicaofertas-20",
      "eraSuspeito": false
+    },
+    {
+     "menor30": true,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0GN51187W",
+     "nome": "Ola Bebê Lavanda Sabão Líquido para Roupas Finas e Delicadas, 3,8L",
+     "preco": 56.69,
+     "era": 84.59,
+     "desconto": 32,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31z5dBHNBQL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0GN51187W?tag=gigicaofertas-20",
+     "eraSuspeito": false
     }
    ]
   },
@@ -7040,6 +7090,20 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
+     "asin": "B0DL783F5L",
+     "nome": "Casillero del diablo blanc cabernet 750",
+     "preco": 48.5,
+     "era": 69.9,
+     "desconto": 30,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31uNkMQTiML._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0DL783F5L?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
      "asin": "B009UWD34O",
      "nome": "White Horse Whisky 1L",
      "preco": 59.9,
@@ -7062,20 +7126,6 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/31BFGvu+6hL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B08VHRNJ3M?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "B006ILMIGE",
-     "nome": "Vodka Grey Goose Original 750ml",
-     "preco": 114.7,
-     "era": 174.9,
-     "desconto": 34,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/31lBOTNpNRL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B006ILMIGE?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -7235,6 +7285,20 @@
      "eraSuspeito": false
     },
     {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0DDZ3MSLX",
+     "nome": "Vinho Branco Chileno Metropolitano D.O. Valle Central Chardonnay",
+     "preco": 24.39,
+     "era": 34.95,
+     "desconto": 30,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31WUu-hG-eL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0DDZ3MSLX?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
      "menor30": true,
      "abaixoMedia": null,
      "baixou": false,
@@ -7323,20 +7387,6 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B07XYH874V",
-     "nome": "Rum Bacardi Carta Blanca 980ml",
-     "preco": 41.44,
-     "era": 52.9,
-     "desconto": 21,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/41ZiyV9P38L._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B07XYH874V?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
      "asin": "B005IZZDAY",
      "nome": "Vodka Smirnoff Nº 21 1,75L",
      "preco": 49.99,
@@ -7403,6 +7453,22 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
+     "asin": "6583187221",
+     "nome": "A sutil arte de atrair",
+     "preco": 12.13,
+     "era": 34.9,
+     "desconto": 65,
+     "selo": "Oferta",
+     "imagem": "https://m.media-amazon.com/images/I/41mlxw+KP-L._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/6583187221?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "fim": "2027-01-04T02:59:59Z",
+     "vendido": 49
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
      "asin": "6583175010",
      "nome": "Daruma: Perseverança + Pôster + Marcador – Primeiro volume da série \"Daruma\", de Monge…",
      "preco": 27.12,
@@ -7432,24 +7498,6 @@
      "imagem": "https://m.media-amazon.com/images/I/61TqfuzDMeL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/6525918588?tag=gigicaofertas-20",
      "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "6555949791",
-     "nome": "Versus Vol. 01: Edição Brasileira",
-     "preco": 18.84,
-     "era": 44.9,
-     "desconto": 58,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/510ljk-0EuL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/6555949791?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "ranking": {
-      "pos": 33,
-      "cat": "Shonen"
-     }
     },
     {
      "menor30": false,
@@ -7677,6 +7725,24 @@
      "ranking": {
       "pos": 1,
       "cat": "História e Crítica"
+     }
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "8527505924",
+     "nome": "Ego transformado",
+     "preco": 14.79,
+     "era": 24.9,
+     "desconto": 40,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/51w0upeA8HL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/8527505924?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "ranking": {
+      "pos": 16,
+      "cat": "Cristandade"
      }
     },
     {
@@ -8006,6 +8072,24 @@
      }
     },
     {
+     "menor30": true,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "6556897876",
+     "nome": "Bíblia NVI Econômica, Capa dura azul, Tulipa",
+     "preco": 28.41,
+     "era": 59.9,
+     "desconto": 52,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/21C+VXnx+IL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/6556897876?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "ranking": {
+      "pos": 1,
+      "cat": "A Palavra de Deus"
+     }
+    },
+    {
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
@@ -8136,26 +8220,6 @@
      }
     },
     {
-     "menor30": true,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "6560950743",
-     "nome": "A Ciência de Ficar Rico",
-     "preco": 13.24,
-     "era": 29.9,
-     "desconto": 55,
-     "selo": "Oferta",
-     "imagem": "https://m.media-amazon.com/images/I/51hh3el4UKL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/6560950743?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "fim": "2027-01-04T02:59:59Z",
-     "vendido": 72,
-     "ranking": {
-      "pos": 5,
-      "cat": "Educação"
-     }
-    },
-    {
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
@@ -8233,24 +8297,6 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "853763963X",
-     "nome": "As Mais Belas Histórias da Bíblia (Maletinha com alça)",
-     "preco": 40.0,
-     "era": 89.9,
-     "desconto": 55,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/41-UXImmpXL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/853763963X?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "ranking": {
-      "pos": 29,
-      "cat": "Religiões"
-     }
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
      "asin": "855651121X",
      "nome": "Devoradores de estrelas: O livro que deu origem ao filme",
      "preco": 55.73,
@@ -8263,6 +8309,24 @@
      "ranking": {
       "pos": 1,
       "cat": "Invasão Alienígena"
+     }
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "6525920698",
+     "nome": "One piece vol. 106",
+     "preco": 18.11,
+     "era": 41.9,
+     "desconto": 56,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/513ro-LUPwL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/6525920698?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "ranking": {
+      "pos": 32,
+      "cat": "Mangá"
      }
     },
     {
@@ -8299,6 +8363,24 @@
      "ranking": {
       "pos": 7,
       "cat": "Literatura Mundial"
+     }
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "8582357400",
+     "nome": "Canção das chuvas eternas (Trilogia Mousai, Livro 1)",
+     "preco": 32.1,
+     "era": 69.8,
+     "desconto": 54,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/51fo6q+8saL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/8582357400?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "ranking": {
+      "pos": 6,
+      "cat": "Urbano e Sobrenatural"
      }
     },
     {
@@ -8353,24 +8435,6 @@
      "ranking": {
       "pos": 1,
       "cat": "Literatura Religiosa"
-     }
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "8545202210",
-     "nome": "O poder da autorresponsabilidade: Livro de bolso: A ferramenta comprovada que gera alta…",
-     "preco": 14.9,
-     "era": 25.0,
-     "desconto": 40,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/41I+NxUa9bL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/8545202210?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "ranking": {
-      "pos": 24,
-      "cat": "Carreiras"
      }
     },
     {
@@ -8443,24 +8507,6 @@
      "ranking": {
       "pos": 9,
       "cat": "Jovens Adultos e Universitários"
-     }
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "6555606452",
-     "nome": "Elon Musk",
-     "preco": 53.83,
-     "era": 99.9,
-     "desconto": 46,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/418hYhj8vZL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/6555606452?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "ranking": {
-      "pos": 1,
-      "cat": "Negócios"
      }
     }
    ]
