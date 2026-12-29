@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-28T22:15",
+ "atualizadoEm": "2026-12-28T22:25",
  "categorias": [
   {
    "id": "destaques",
@@ -959,6 +959,27 @@
      "ranking": {
       "pos": 18,
       "cat": "Sobre Meninas e Mulheres"
+     },
+     "categoria": "Livros"
+    },
+    {
+     "menor30": true,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "6555115041",
+     "nome": "Se ele estivesse comigo: Fenômeno do TikTok",
+     "preco": 33.72,
+     "era": 64.9,
+     "desconto": 48,
+     "selo": "Oferta",
+     "imagem": "https://m.media-amazon.com/images/I/41s+x5GK59L._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/6555115041?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "fim": "2027-01-04T02:59:59Z",
+     "vendido": 87,
+     "ranking": {
+      "pos": 23,
+      "cat": "Problemas Sociais e na Família"
      },
      "categoria": "Livros"
     },
@@ -3204,20 +3225,6 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B08B2VZGSX",
-     "nome": "Océane Máscara Facial com Ácido Hialurônico - Serum Face Mask 20ml",
-     "preco": 15.9,
-     "era": 27.42,
-     "desconto": 42,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/31dxV126UeL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B08B2VZGSX?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
      "asin": "B0CYJ9Z6SZ",
      "nome": "Blush Cintilante Océane Glossy Edition, Rose Pink, 8g",
      "preco": 52.9,
@@ -3271,21 +3278,6 @@
      "eraSuspeito": false
     },
     {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "B0H4RX5QTN",
-     "nome": "Óleo Vegetal de Ojon 100% Puro e Natural 30ml",
-     "preco": 20.1,
-     "era": 29.89,
-     "desconto": 32,
-     "selo": "Oferta",
-     "imagem": "https://m.media-amazon.com/images/I/31KCAjiPdCL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B0H4RX5QTN?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "fim": "2027-01-01T02:59:59Z"
-    },
-    {
      "menor30": true,
      "abaixoMedia": null,
      "baixou": false,
@@ -3297,20 +3289,6 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/41NioiYkd7L._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B074LTNQBP?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "B0F8KPCYZ8",
-     "nome": "Yellow Professional Nutritive Shampoo - Shampoo nutritivo para cabelos secos 1000ml",
-     "preco": 83.9,
-     "era": 134.9,
-     "desconto": 37,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/31yFJPGChYL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B0F8KPCYZ8?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -3401,14 +3379,14 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B0BLBZVVW7",
-     "nome": "Base Líquida Maybelline Fit Me Fresh Tint Vitamina C FPS 50 Cor 01 30ml",
-     "preco": 60.0,
-     "era": 111.29,
-     "desconto": 46,
+     "asin": "B0BZQ6M374",
+     "nome": "Modelador de Cachos Mondial, Preto e Vermelho, Bivolt",
+     "preco": 69.98,
+     "era": 99.9,
+     "desconto": 29,
      "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/31jes0c4J4L._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B0BLBZVVW7?tag=gigicaofertas-20",
+     "imagem": "https://m.media-amazon.com/images/I/31KTLwMI-8L._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0BZQ6M374?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -3468,17 +3446,59 @@
      "eraSuspeito": false
     },
     {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B06X974F7H",
+     "nome": "Tío Nacho Antigrisalho Shampoo 415ml - Henna, Geleia Real e Antiqueda",
+     "preco": 22.99,
+     "era": 42.99,
+     "desconto": 46,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/51+OqChnEzL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B06X974F7H?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
      "menor30": true,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B07FYLRHXP",
-     "nome": "Widi Care Juba Mousse Criador de Cachos 200ml",
-     "preco": 38.12,
-     "era": 72.07,
+     "asin": "B079VPS7NM",
+     "nome": "Protetor Solar Corporal em Creme Sundown Praia e Piscina, FPS 30, 200ml",
+     "preco": 32.99,
+     "era": 55.99,
+     "desconto": 41,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/41+jt5v1qGS._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B079VPS7NM?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B07DHRL34V",
+     "nome": "Loção Hidratante Corporal Johnson's Baby, 200ml",
+     "preco": 25.49,
+     "era": 48.99,
      "desconto": 47,
      "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/31dywa5czPL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B07FYLRHXP?tag=gigicaofertas-20",
+     "imagem": "https://m.media-amazon.com/images/I/31o4CEKXOFL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B07DHRL34V?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B07F483M6T",
+     "nome": "Protetor Solar em Bastão Pink Cheeks, Sem Cor, FPS 90, 15,5g",
+     "preco": 70.59,
+     "era": 119.9,
+     "desconto": 41,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/319nnLyqs0L._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B07F483M6T?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -3739,6 +3759,34 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
+     "asin": "B0BF9HQQNF",
+     "nome": "Base Líquida Maybelline Fit Me Fresh Tint Vitamina C FPS 50 Cor 02 30ml",
+     "preco": 67.37,
+     "era": 111.29,
+     "desconto": 39,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/315qJPJ1-PL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0BF9HQQNF?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0D9R6WVM4",
+     "nome": "Secador de Cabelo Philco PSC2300, Bivolt, 2200W",
+     "preco": 119.9,
+     "era": 183.37,
+     "desconto": 34,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31UxjdRLNWL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0D9R6WVM4?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
      "asin": "B08GB65ZB7",
      "nome": "Sérum de Vitamina C Pura Melano CC, 20g",
      "preco": 69.9,
@@ -3823,6 +3871,20 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
+     "asin": "B07F1QWPN9",
+     "nome": "Monange Hidratante Desodorante Iogurte E Aveia 200 Ml",
+     "preco": 8.84,
+     "era": 12.49,
+     "desconto": 29,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31oLcU2D5AL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B07F1QWPN9?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
      "asin": "B08H4FSGDW",
      "nome": "Maybelline NY Lash Sensational Sky High Máscara de Cílios Lavável, Escova Flexível…",
      "preco": 71.9,
@@ -3831,6 +3893,20 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/41KVXHsPQFL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B08H4FSGDW?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0CGVXXYF4",
+     "nome": "Creme Facial Rejuvenescedor Mantecorp Ivy C Acqua, 30ml",
+     "preco": 177.99,
+     "era": 259.9,
+     "desconto": 31,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31BVMJwDVmL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0CGVXXYF4?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -3876,6 +3952,20 @@
      "eraSuspeito": false
     },
     {
+     "menor30": true,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B07DKLQK5C",
+     "nome": "Protetor Solar NIVEA Sun Protect e Bronze, FPS 30, 125ml",
+     "preco": 30.99,
+     "era": 46.9,
+     "desconto": 33,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31aYMLKp75L._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B07DKLQK5C?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
@@ -3887,6 +3977,20 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/31q0ARUP4GL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B08L6YHZ75?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0FG1Q5D9D",
+     "nome": "Dove Shampoo Nutrição + Tri-Óleos 370ml",
+     "preco": 20.29,
+     "era": 29.9,
+     "desconto": 32,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/21sxSZLUfdL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0FG1Q5D9D?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -3915,20 +4019,6 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/31XBdp8TGKL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B0F9B9TJK2?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "B0GY9B1RQL",
-     "nome": "Dove Hidratante Sérum Corporal Glicólico + Reparador de Textura 380ml",
-     "preco": 39.89,
-     "era": 53.48,
-     "desconto": 25,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/31XRm8VcIDL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B0GY9B1RQL?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -5072,20 +5162,6 @@
      "eraSuspeito": false
     },
     {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "B0CGVXXYF4",
-     "nome": "Creme Facial Rejuvenescedor Mantecorp Ivy C Acqua, 30ml",
-     "preco": 177.99,
-     "era": 259.9,
-     "desconto": 31,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/31BVMJwDVmL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B0CGVXXYF4?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
      "menor30": true,
      "abaixoMedia": null,
      "baixou": false,
@@ -5229,6 +5305,20 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/51cSS8K8g5L._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B0BFT18H8D?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0DG61Y56R",
+     "nome": "100% Whey Max Titanium x Dr. Peanut (900g), Sabor Bombom Italiano",
+     "preco": 159.89,
+     "era": 213.19,
+     "desconto": 25,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/41wVFDK0N2L._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0DG61Y56R?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -5424,6 +5514,20 @@
      "menor30": true,
      "abaixoMedia": null,
      "baixou": false,
+     "asin": "B078D7MH2P",
+     "nome": "Finish Powerball Detergente para Lava Louças em Tabletes e Secante, 13 Tabletes",
+     "preco": 26.23,
+     "era": 60.1,
+     "desconto": 56,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/41MZOp1zHlL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B078D7MH2P?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
      "asin": "B07F1X5GSR",
      "nome": "Protetor Diário Carefree, Com Fragrância, 80 Unidades",
      "preco": 14.99,
@@ -5573,6 +5677,20 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/41260RtaiUL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B0BDMTW21P?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "B0F1HJJB1G",
+     "nome": "Desodorante Corporal Aerossol Rexona All Body, Wild Rose, 150ml",
+     "preco": 13.9,
+     "era": 30.99,
+     "desconto": 55,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/31OVCuGbOdL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0F1HJJB1G?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -6109,20 +6227,6 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B07MFFQRG9",
-     "nome": "Desodorante Roll-on Giovanna Baby Blue, 50ml, Pack com 2 Unidades",
-     "preco": 10.99,
-     "era": 17.12,
-     "desconto": 35,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/41X+Lz3ZAuL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B07MFFQRG9?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
      "asin": "B07MQGCR7X",
      "nome": "Monange Anti Frutas Vermelha Aero,90g , Incolor",
      "preco": 8.99,
@@ -6159,20 +6263,6 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/41oxUB-0gWL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/B092VCW757?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "B09K29GXBP",
-     "nome": "Rexona Desodorante Antitranspirante Aerossol Powder Dry 250 ML, Leve Mais Pague Menos…",
-     "preco": 20.78,
-     "era": 29.44,
-     "desconto": 29,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/31ufReXJ1aL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B09K29GXBP?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -6371,20 +6461,6 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "B004V54ZVK",
-     "nome": "Vodka Absolut - 1 Litro",
-     "preco": 82.4,
-     "era": 136.9,
-     "desconto": 39,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/31UYeZ+swCL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B004V54ZVK?tag=gigicaofertas-20",
-     "eraSuspeito": false
-    },
-    {
-     "menor30": false,
-     "abaixoMedia": null,
-     "baixou": false,
      "asin": "B075NVFY6W",
      "nome": "Concha y Toro Marques De Casa Concha Cabernet Sauvignon 750ml",
      "preco": 94.43,
@@ -6447,8 +6523,8 @@
      "era": 47.67,
      "desconto": 39,
      "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/314AX66IO5L._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/B01K1IQMFM?tag=gigicaofertas-20",
+     "imagem": "https://m.media-amazon.com/images/I/31UYeZ+swCL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B004V54ZVK?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -6814,6 +6890,20 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
+     "asin": "B0B7283484",
+     "nome": "Jim Beam Whisky Bourbon Americano Apple 1L",
+     "preco": 77.9,
+     "era": 106.18,
+     "desconto": 26,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/41QSl0CjV2L._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/B0B7283484?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
      "asin": "B07H64DCRV",
      "nome": "Concha y Toro Reservado Malbec 750ml",
      "preco": 26.91,
@@ -7152,15 +7242,21 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
-     "asin": "6555522119",
-     "nome": "Memórias de um Sargento de Milícias",
-     "preco": 14.28,
-     "era": 29.9,
-     "desconto": 52,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/513Jc5KHfdL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/6555522119?tag=gigicaofertas-20",
-     "eraSuspeito": false
+     "asin": "6583175010",
+     "nome": "Daruma: Perseverança + Pôster + Marcador – Primeiro volume da série \"Daruma\", de Monge…",
+     "preco": 27.12,
+     "era": 64.9,
+     "desconto": 58,
+     "selo": "Oferta",
+     "imagem": "https://m.media-amazon.com/images/I/51gtIc72JIL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/6583175010?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "fim": "2027-01-04T02:59:59Z",
+     "vendido": 70,
+     "ranking": {
+      "pos": 35,
+      "cat": "HQs e Graphic Novels"
+     }
     },
     {
      "menor30": false,
@@ -7214,6 +7310,20 @@
      "selo": null,
      "imagem": "https://m.media-amazon.com/images/I/61TqfuzDMeL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/6525918588?tag=gigicaofertas-20",
+     "eraSuspeito": false
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
+     "asin": "655552748X",
+     "nome": "Iracema",
+     "preco": 13.35,
+     "era": 24.9,
+     "desconto": 46,
+     "selo": null,
+     "imagem": "https://m.media-amazon.com/images/I/51Xo1-XENJL._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/655552748X?tag=gigicaofertas-20",
      "eraSuspeito": false
     },
     {
@@ -7423,24 +7533,6 @@
      "eraSuspeito": false,
      "fim": "2027-01-04T02:59:59Z",
      "vendido": 59
-    },
-    {
-     "menor30": true,
-     "abaixoMedia": null,
-     "baixou": false,
-     "asin": "8542242742",
-     "nome": "Estrelas nascentes explodem no seu caminho",
-     "preco": 25.72,
-     "era": 54.9,
-     "desconto": 53,
-     "selo": null,
-     "imagem": "https://m.media-amazon.com/images/I/51SRsvDeGSL._SL500_.jpg",
-     "link": "https://www.amazon.com.br/dp/8542242742?tag=gigicaofertas-20",
-     "eraSuspeito": false,
-     "ranking": {
-      "pos": 4,
-      "cat": "Humorística"
-     }
     },
     {
      "menor30": false,
@@ -8082,6 +8174,26 @@
      "menor30": false,
      "abaixoMedia": null,
      "baixou": false,
+     "asin": "6555115041",
+     "nome": "Se ele estivesse comigo: Fenômeno do TikTok",
+     "preco": 33.72,
+     "era": 64.9,
+     "desconto": 48,
+     "selo": "Oferta",
+     "imagem": "https://m.media-amazon.com/images/I/41s+x5GK59L._SL500_.jpg",
+     "link": "https://www.amazon.com.br/dp/6555115041?tag=gigicaofertas-20",
+     "eraSuspeito": false,
+     "fim": "2027-01-04T02:59:59Z",
+     "vendido": 87,
+     "ranking": {
+      "pos": 23,
+      "cat": "Problemas Sociais e na Família"
+     }
+    },
+    {
+     "menor30": false,
+     "abaixoMedia": null,
+     "baixou": false,
      "asin": "8584395784",
      "nome": "Box - Amores Improváveis (Nova Edição)",
      "preco": 190.37,
@@ -8091,6 +8203,8 @@
      "imagem": "https://m.media-amazon.com/images/I/41r6hjOjbVL._SL500_.jpg",
      "link": "https://www.amazon.com.br/dp/8584395784?tag=gigicaofertas-20",
      "eraSuspeito": false,
+     "fim": "2027-01-04T02:59:59Z",
+     "vendido": 49,
      "ranking": {
       "pos": 7,
       "cat": "Jovens Adultos e Universitários"
